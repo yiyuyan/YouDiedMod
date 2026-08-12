@@ -1,7 +1,7 @@
 package cn.ksmcbrigade.ydm.screens;
 
 import cn.ksmcbrigade.ydm.Constants;
-import com.mojang.blaze3d.platform.GlStateManager;
+import com.mojang.blaze3d.opengl.GlStateManager;
 import com.mojang.blaze3d.systems.RenderSystem;
 import net.minecraft.Util;
 import net.minecraft.client.gui.GuiGraphics;
@@ -11,6 +11,8 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
+import org.lwjgl.opengl.GL;
+import org.lwjgl.opengl.GL11;
 
 public class DeathSplashScreen extends DeathScreenWrapper {
     private static final ResourceLocation TIMES_FONT = ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, "times");
@@ -67,8 +69,9 @@ public class DeathSplashScreen extends DeathScreenWrapper {
             fadeIn = Mth.clamp(fOut, 0.0F, 1.0F);
         }
 
-        RenderSystem.enableBlend();
-        RenderSystem.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+       // GlStateManager._enableBlend();
+        //GL11.glBlendFunc(770,771);
+        //RenderSystem.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
         RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, fadeIn);
 
         for (GuiEventListener guieventlistener : deathScreen.children()) {
