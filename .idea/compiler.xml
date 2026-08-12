@@ -9,20 +9,14 @@
         </processorPath>
         <module name="YouDiedMod.common.main" />
       </profile>
-      <profile name="Gradle Imported" enabled="true">
-        <outputRelativeToContentRoot value="true" />
-        <processorPath useClasspath="false">
-          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5-SNAPSHOT/98b6c982030c7e9d79d3e78b31d86b285f292146/mixin-0.8.5-SNAPSHOT-processor.jar" />
-        </processorPath>
-      </profile>
     </annotationProcessing>
     <bytecodeTargetLevel target="21" />
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
-      <module name="YouDiedMod.fabric" options="-AoutRefMapFile=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\classes\java\main\ydm.refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_5.layered+hash.812975100-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Administrator\.gradle\caches\fabric-loom\1.21.5\loom.mappings.1_21_5.layered+hash.812975100-v2\mappings.tiny" />
-      <module name="YouDiedMod.fabric.main" options="-AoutRefMapFile=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\classes\java\main\ydm.refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_5.layered+hash.812975100-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Administrator\.gradle\caches\fabric-loom\1.21.5\loom.mappings.1_21_5.layered+hash.812975100-v2\mappings.tiny" />
-      <module name="YouDiedMod.fabric.test" options="-AoutRefMapFile=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\classes\java\test\test-ydm.refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_5.layered+hash.812975100-v2.test.tiny -AinMapFileNamedIntermediary=C:\Users\Administrator\.gradle\caches\fabric-loom\1.21.5\loom.mappings.1_21_5.layered+hash.812975100-v2\mappings.tiny" />
+      <module name="YouDiedMod.fabric" options="-AoutRefMapFile=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\classes\java\main\ydm.refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_6.layered+hash.208643325-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Administrator\.gradle\caches\fabric-loom\1.21.6\loom.mappings.1_21_6.layered+hash.208643325-v2\mappings.tiny" />
+      <module name="YouDiedMod.fabric.main" options="-AoutRefMapFile=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\classes\java\main\ydm.refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_6.layered+hash.208643325-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Administrator\.gradle\caches\fabric-loom\1.21.6\loom.mappings.1_21_6.layered+hash.208643325-v2\mappings.tiny" />
+      <module name="YouDiedMod.fabric.test" options="-AoutRefMapFile=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\classes\java\test\test-ydm.refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_6.layered+hash.208643325-v2.test.tiny -AinMapFileNamedIntermediary=C:\Users\Administrator\.gradle\caches\fabric-loom\1.21.6\loom.mappings.1_21_6.layered+hash.208643325-v2\mappings.tiny" />
     </option>
   </component>
 </project>

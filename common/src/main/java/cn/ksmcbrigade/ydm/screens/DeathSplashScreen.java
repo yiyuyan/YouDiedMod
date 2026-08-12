@@ -11,8 +11,6 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
-import org.lwjgl.opengl.GL;
-import org.lwjgl.opengl.GL11;
 
 public class DeathSplashScreen extends DeathScreenWrapper {
     private static final ResourceLocation TIMES_FONT = ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, "times");
@@ -72,7 +70,7 @@ public class DeathSplashScreen extends DeathScreenWrapper {
        // GlStateManager._enableBlend();
         //GL11.glBlendFunc(770,771);
         //RenderSystem.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
-        RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, fadeIn);
+        //RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, fadeIn);
 
         for (GuiEventListener guieventlistener : deathScreen.children()) {
             if (guieventlistener instanceof AbstractWidget) {
@@ -94,15 +92,17 @@ public class DeathSplashScreen extends DeathScreenWrapper {
             float scaleZoom = Mth.lerp(zoomIn, 0F, 0.4F);
             float scale = 2.6F + scaleZoom;
 
-            guiGraphics.pose().pushPose();
-            guiGraphics.pose().translate(x + (w / 2f), y, 0);
-            guiGraphics.pose().scale(scale, scale, scale);
+            //guiGraphics.pose().pushPose();
+            guiGraphics.pose().pushMatrix();
+            guiGraphics.pose().translate(x + (w / 2f), y);
+            guiGraphics.pose().scale(scale, scale);
 
             int l = Mth.ceil(fadeInText * 255.0F) << 24;
             if ((l & 0xfc000000) != 0) {
                 guiGraphics.drawString(font, deathTitle, (int) -(w/2f), -(font.lineHeight / 4), 0x008a0001 | l, false);
             }
-            guiGraphics.pose().popPose();
+            //guiGraphics.pose().popPose();
+            guiGraphics.pose().popMatrix();
         } else {
             int l = Mth.ceil(fadeIn * 255.0F) << 24;
             if ((l & 0xfc000000) != 0) {

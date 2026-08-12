@@ -48,10 +48,13 @@ public class DeathScreenWrapper extends DeathScreen {
         int alphaColor = Mth.ceil(this.alpha * 255.0F) << 24;
 
         guiGraphics.fillGradient(0, 0, this.width, this.height, 0x60500000, 0xa0803030);
-        guiGraphics.pose().pushPose();
-        guiGraphics.pose().scale(2.0F, 2.0F, 2.0F);
+        //guiGraphics.pose().pushPose();
+        guiGraphics.pose().pushMatrix();
+       // guiGraphics.pose().scale(2.0F, 2.0F, 2.0F);
+        guiGraphics.pose().scale(2.0f,2.0f);
         guiGraphics.drawCenteredString(this.font, deathScreen.getTitle(), this.width / 2 / 2, 30, 0xffffff | alphaColor);
-        guiGraphics.pose().popPose();
+        //guiGraphics.pose().popPose();
+        guiGraphics.pose().popMatrix();
         if (deathScreenAccessor.getCauseOfDeath() != null) {
             guiGraphics.drawCenteredString(this.font, deathScreenAccessor.getCauseOfDeath(), this.width / 2, 85, 0xffffff | alphaColor);
         }
