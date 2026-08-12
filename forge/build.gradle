@@ -87,3 +87,11 @@ sourceSets.each {
     it.output.resourcesDir = dir
     it.java.destinationDirectory = dir
 }
+
+jar {
+    manifest {
+        attributes([
+                "MixinConfigs": "${project.mod_id}.mixins.json, ${project.mod_id}.forge.mixins.json"
+        ])
+    }
+}
