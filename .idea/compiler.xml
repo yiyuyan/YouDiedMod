@@ -10,6 +10,6 @@
         <module name="YouDiedMod.common.main" />
       </profile>
     </annotationProcessing>
-    <bytecodeTargetLevel target="21" />
+    <bytecodeTargetLevel target="25" />
   </component>
 </project>
