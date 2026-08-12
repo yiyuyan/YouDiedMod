@@ -7,7 +7,7 @@
   "mixins": [],
   "client": [
     "DeathScreenAccessor",
-    "MinecraftMixin",
+    "GuiMixin",
     "ScreenAccessor"
   ],
   "server": [],
