@@ -1,6 +1,6 @@
 package cn.ksmcbrigade.ydm;
 
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
 
 // This class is part of the common project meaning it is shared between all supported loaders. Code written here can only
@@ -9,7 +9,7 @@ import net.minecraft.sounds.SoundEvent;
 // however it will be compatible with all supported mod loaders.
 public class CommonClass {
 
-    public static SoundEvent DEATH_SOUND = SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, "death"));
+    public static SoundEvent DEATH_SOUND = SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "death"));
 
     // The loader specific projects are able to import and use any code from the common project. This allows you to
     // write the majority of your code here and load it from your loader specific projects. This example has some

@@ -17,7 +17,4 @@ public interface DeathScreenAccessor {
 
     @Accessor("deathScore")
     Component getDeathScore();
-
-    @Invoker("getClickedComponentStyleAt")
-    Style invokeToGetClickedComponentStyleAt(int x);
 }

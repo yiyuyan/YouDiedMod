@@ -12,11 +12,4 @@
     </annotationProcessing>
     <bytecodeTargetLevel target="21" />
   </component>
-  <component name="JavacSettings">
-    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
-      <module name="YouDiedMod.fabric" options="-AoutRefMapFile=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\classes\java\main\ydm.refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_9.layered+hash.1797277479-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Administrator\.gradle\caches\fabric-loom\1.21.9\loom.mappings.1_21_9.layered+hash.1797277479-v2\mappings.tiny" />
-      <module name="YouDiedMod.fabric.main" options="-AoutRefMapFile=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\classes\java\main\ydm.refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_9.layered+hash.1797277479-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Administrator\.gradle\caches\fabric-loom\1.21.9\loom.mappings.1_21_9.layered+hash.1797277479-v2\mappings.tiny" />
-      <module name="YouDiedMod.fabric.test" options="-AoutRefMapFile=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\classes\java\test\test-ydm.refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Users\Administrator\IdeaProjects\YouDiedMod\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_9.layered+hash.1797277479-v2.test.tiny -AinMapFileNamedIntermediary=C:\Users\Administrator\.gradle\caches\fabric-loom\1.21.9\loom.mappings.1_21_9.layered+hash.1797277479-v2\mappings.tiny" />
-    </option>
-  </component>
 </project>
