@@ -1,20 +1,19 @@
 package cn.ksmcbrigade.ydm.screens;
 
 import cn.ksmcbrigade.ydm.Constants;
-import com.mojang.blaze3d.opengl.GlStateManager;
-import com.mojang.blaze3d.systems.RenderSystem;
 import net.minecraft.Util;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.components.events.GuiEventListener;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.FontDescription;
 import net.minecraft.network.chat.Style;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 
 public class DeathSplashScreen extends DeathScreenWrapper {
     private static final ResourceLocation TIMES_FONT = ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, "times");
-    private static final Style ROOT_STYLE = Style.EMPTY.withFont(TIMES_FONT);
+    private static final Style ROOT_STYLE = Style.EMPTY.withFont(new FontDescription.Resource(TIMES_FONT));
     private final Component deathTitle;
     private final DeathScreenWrapper deathScreen;
 

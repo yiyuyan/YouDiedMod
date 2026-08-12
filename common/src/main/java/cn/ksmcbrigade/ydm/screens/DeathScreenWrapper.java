@@ -7,6 +7,8 @@ import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.components.Renderable;
 import net.minecraft.client.gui.components.events.GuiEventListener;
 import net.minecraft.client.gui.screens.DeathScreen;
+import net.minecraft.client.input.KeyEvent;
+import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.Style;
 import net.minecraft.util.Mth;
 import org.jetbrains.annotations.NotNull;
@@ -79,9 +81,9 @@ public class DeathScreenWrapper extends DeathScreen {
     }
 
     @Override
-    public boolean mouseClicked(double pMouseX, double pMouseY, int pButton) {
+    public boolean mouseClicked(MouseButtonEvent event, boolean isDoubleClick) {
         if (condition.getAsBoolean())
-            return deathScreen.mouseClicked(pMouseX, pMouseY, pButton);
+            return deathScreen.mouseClicked(event,isDoubleClick);
         return false;
     }
 
@@ -98,17 +100,17 @@ public class DeathScreenWrapper extends DeathScreen {
     }
 
     @Override
-    public boolean mouseReleased(double pMouseX, double pMouseY, int pButton) {
+    public boolean mouseReleased(MouseButtonEvent event) {
         if (condition.getAsBoolean())
-            return deathScreen.mouseReleased(pMouseX, pMouseY, pButton);
-        return super.mouseReleased(pMouseX, pMouseY, pButton);
+            return deathScreen.mouseReleased(event);
+        return super.mouseReleased(event);
     }
 
     @Override
-    public boolean mouseDragged(double pMouseX, double pMouseY, int pButton, double pDragX, double pDragY) {
+    public boolean mouseDragged(MouseButtonEvent event, double mouseX, double mouseY) {
         if (condition.getAsBoolean())
-            return deathScreen.mouseDragged(pMouseX, pMouseY, pButton, pDragX, pDragY);
-        return super.mouseDragged(pMouseX, pMouseY, pButton, pDragX, pDragY);
+            return deathScreen.mouseDragged(event,mouseX,mouseY);
+        return super.mouseDragged(event, mouseX, mouseY);
     }
 
     @Override
@@ -119,10 +121,10 @@ public class DeathScreenWrapper extends DeathScreen {
     }
 
     @Override
-    public boolean keyPressed(int pKeyCode, int pScanCode, int pModifiers) {
+    public boolean keyPressed(KeyEvent event) {
         if (condition.getAsBoolean())
-            return deathScreen.keyPressed(pKeyCode, pScanCode, pModifiers);
-        return super.keyPressed(pKeyCode, pScanCode, pModifiers);
+            return deathScreen.keyPressed(event);
+        return super.keyPressed(event);
     }
 
     @Override
@@ -144,10 +146,10 @@ public class DeathScreenWrapper extends DeathScreen {
     }
 
     @Override
-    public boolean keyReleased(int pKeyCode, int pScanCode, int pModifiers) {
+    public boolean keyReleased(KeyEvent event) {
         if (condition.getAsBoolean())
-            return deathScreen.keyReleased(pKeyCode, pScanCode, pModifiers);
-        return super.keyReleased(pKeyCode, pScanCode, pModifiers);
+            return deathScreen.keyReleased(event);
+        return super.keyReleased(event);
     }
 
     @Override
